@@ -10,6 +10,8 @@
 
 [【东方Project】幻想万华镜【1080P/720P】【赤砂幻影组&白月字幕组&届恋字幕组】vivian198808配音](https://www.bilibili.com/video/BV1s7411K7MA)
 
+[【图片】DD的自机素材提供-露米娅【东方吧】_百度贴吧](https://tieba.baidu.com/p/5247189355?pid=109914261129&cid=0#109914261129)
+
 引用的外部文件如下：
 
 assets/images：大部分来自「东方千夜帖」Android版解包文件
@@ -19,6 +21,8 @@ error.jpg：著名的威严满满（bao tou dun fang）
 loading.gif：来自网络
 
 power_orb.png：来自「旅行恋恋」Steam版资源文件
+
+player/rumia_shot.png：来自贴吧
 
 
 assets/sounds：大部分音效来自「东方地灵殿」解包文件，音乐来自网易云的无损版本
