@@ -18,6 +18,7 @@ error.jpg：著名的威严满满（bao tou dun fang）
 
 loading.gif：来自网络
 
+power_orb.png：来自「旅行恋恋」Steam版资源文件
 
 
 assets/sounds：大部分音效来自「东方地灵殿」解包文件，音乐来自网易云的无损版本
