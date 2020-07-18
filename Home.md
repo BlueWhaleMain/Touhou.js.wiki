@@ -22,6 +22,8 @@ loading.gif：来自网络
 
 power_orb.png：来自「旅行恋恋」Steam版资源文件
 
+spell_practice.png：来自「东方永夜抄」游戏截图
+
 player/rumia_shot.png：来自贴吧
 
 
