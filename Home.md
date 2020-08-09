@@ -27,7 +27,7 @@ spell_practice.png：来自「东方永夜抄」游戏截图
 player/rumia_shot.png：来自贴吧
 
 
-assets/sounds：大部分音效来自「东方地灵殿」解包文件，音乐来自网易云的无损版本
+assets/sounds：大部分音效来自「东方地灵殿」解包文件，音乐来自原声WAV
 
 loading.aac：录制的「幻想万华镜」片段
 
